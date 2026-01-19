@@ -2,6 +2,7 @@ import { Montserrat, Poppins, Inter} from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import LenisWrapper from "@/components/LenisWrapper";
+import Providers from "@/lib/Providers";
 
 const monserrat = Montserrat({
   variable: "--font-monserrat-san-serif",
@@ -33,10 +34,12 @@ export default function RootLayout({ children }) {
       <body
         className={ `${monserrat.variable} ${poppins.variable} ${inter.variable} pt-20 antialiased`}
       >
-        <Header/>
-        <LenisWrapper>
-          <main>{children}</main>
-        </LenisWrapper>
+        <Providers> 
+          <Header />
+          <LenisWrapper>
+            <main>{children}</main>
+          </LenisWrapper>
+        </Providers>
       </body>
     </html>
   );

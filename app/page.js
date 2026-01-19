@@ -1,8 +1,10 @@
-import Signup from "@/components/Signup";
-
+import { redirect } from 'next/navigation';
 export default function Home() {
+
+  redirect('/signup');
   return (
     <>
+    
     </>
 
   );
